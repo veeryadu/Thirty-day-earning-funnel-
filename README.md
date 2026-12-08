@@ -212,7 +212,7 @@ footer p{line-height:1.8;margin-top:15px;max-width:750px}
 <div class="heading reveal"><span class="kicker">MEET YOUR INSTRUCTOR</span><h2>Learn with a <span class="gradient">real person.</span></h2></div>
 <div class="trainer reveal">
 <div class="photo">ADD YOUR REAL PHOTO HERE</div>
-<div><span class="kicker">PROGRAM INSTRUCTOR</span><h3>[Your Real Name]</h3><p>Introduce yourself here. Explain your real experience with websites, AI tools and the projects you have built. Tell learners what they can expect from your classes.</p></div>
+<div><span class="kicker">PROGRAM INSTRUCTOR</span><h3>[Ranjeet Yadav Sir]</h3><p>Introduce yourself here. Explain your real experience with websites, AI tools and the projects you have built. Tell learners what they can expect from your classes.</p></div>
 </div></div></section>
 
 <section class="price-section" id="enroll"><div class="container">
