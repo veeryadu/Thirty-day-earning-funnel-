@@ -1,457 +1,281 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07111f">
-<title>Zero to Website Business | AI Academy</title>
-<meta name="description" content="30 Days of live practical AI business training. Learn websites, apps, YouTube and AI agency building.">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Zero to Website Business | AI Business Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+:root{--bg:#080b16;--panel:#111a30;--white:#f5f7ff;--muted:#a3aec5;--cyan:#54e8ff;--purple:#9b83ff;--line:#ffffff19}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-font-family:Inter,sans-serif;
-background:#07111f;color:#f4f7ff;
-line-height:1.7;overflow-x:hidden
-}
-:root{
---blue:#4285ff;
---cyan:#36dfff;
---muted:#9aabc1;
---card:#101e31;
---border:#233750;
-}
-.container{width:90%;max-width:1150px;margin:auto}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif}
 a{text-decoration:none;color:inherit}
-header{
-position:sticky;top:0;z-index:100;
-background:#07111feF;
-backdrop-filter:blur(18px);
-border-bottom:1px solid var(--border)
-}
-nav{
-height:75px;display:flex;
-align-items:center;justify-content:space-between
-}
-.logo{font-size:19px;font-weight:900;letter-spacing:-1px}
+.container{width:min(1150px,91%);margin:auto}
+.gradient{background:linear-gradient(100deg,var(--cyan),var(--purple));-webkit-background-clip:text;color:transparent}
+nav{position:sticky;top:0;z-index:20;background:#080b16ed;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.nav{height:75px;display:flex;justify-content:space-between;align-items:center}
+.logo{font:700 21px 'Space Grotesk'}
 .logo span{color:var(--cyan)}
-.navlinks{display:flex;align-items:center;gap:25px;font-size:12px;color:var(--muted)}
-.navlinks a:hover{color:var(--cyan)}
-.navbtn,.btn{
-display:inline-block;
-background:linear-gradient(100deg,#37dfff,#4285ff);
-color:#061321;padding:13px 22px;
-border-radius:8px;font-weight:900;
-font-size:13px;border:0;cursor:pointer
+.links{display:flex;gap:24px;font-size:13px;color:var(--muted)}
+.links a:hover{color:white}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--cyan),#a9f4ff);color:#07101a;font-weight:800;padding:14px 22px;border-radius:12px;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #54e8ff35}
+.hero{padding:100px 0 85px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:500px;height:500px;right:-150px;top:-150px;background:#6555ff22;filter:blur(100px);border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center;position:relative}
+.tag{display:inline-block;color:var(--cyan);border:1px solid #54e8ff45;background:#54e8ff0c;padding:9px 14px;border-radius:30px;font-size:11px;letter-spacing:2px;font-weight:800;margin-bottom:25px}
+h1{font:700 clamp(42px,6vw,72px)/1.05 'Space Grotesk';letter-spacing:-3px;margin-bottom:23px}
+.hero p{color:var(--muted);font-size:17px;line-height:1.8;max-width:570px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0}
+.secondary{border:1px solid var(--line);padding:14px 20px;border-radius:12px;font-weight:700}
+.visual{min-height:390px;display:grid;place-items:center;position:relative}
+.orbit{width:300px;height:300px;border:1px solid #54e8ff55;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 80px #6655ff25,inset 0 0 60px #54e8ff12;animation:float 5s infinite ease-in-out}
+.orbit:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #9b83ff55;border-radius:50%}
+.core{width:120px;height:120px;border-radius:32px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),#7161ff);color:#07101a;font:700 45px 'Space Grotesk';box-shadow:0 0 65px #54e8ff55;transform:rotate(-8deg)}
+.float{position:absolute;background:#17213a;border:1px solid var(--line);padding:15px;border-radius:14px;font-size:13px}
+.float strong{display:block;margin-bottom:5px}
+.float small{color:var(--muted)}
+.f1{top:40px;right:0}.f2{bottom:40px;left:0}
+@keyframes float{50%{transform:translateY(-12px)}}
+.stats{border-block:1px solid var(--line);padding:27px 0;background:#ffffff04}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:20px}
+.stat strong{display:block;font:700 26px 'Space Grotesk'}
+.stat span{font-size:12px;color:var(--muted)}
+section{padding:85px 0}
+.heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.kicker{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px}
+h2{font:700 clamp(30px,4vw,45px)/1.15 'Space Grotesk';margin:13px 0}
+.heading p{color:var(--muted);line-height:1.8}
+.modules{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.module{background:linear-gradient(145deg,#17213a,#0d1426);border:1px solid var(--line);padding:24px;border-radius:19px;transition:.3s}
+.module:hover{transform:translateY(-7px);border-color:#54e8ff80}
+.num{font-size:12px;color:var(--cyan);font-weight:800;letter-spacing:2px}
+.module-icon{font-size:30px;margin:20px 0}
+.module h3{font:700 19px 'Space Grotesk';margin-bottom:12px}
+.module p,.week p{color:var(--muted);font-size:13px;line-height:1.8}
+.days{display:block;color:var(--cyan);font-size:11px;font-weight:800;margin-top:18px}
+.dark-section{background:#ffffff04;border-block:1px solid var(--line)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.two-col p{color:var(--muted);line-height:1.9;margin-top:15px}
+.features{display:grid;gap:15px;margin-top:25px}
+.feature{font-size:14px}.feature b{color:var(--cyan);margin-right:10px}
+.preview{background:linear-gradient(145deg,#17213a,#0d1426);padding:25px;border:1px solid var(--line);border-radius:20px}
+.preview-window{padding:24px;background:#080d1a;border-radius:14px;border:1px solid var(--line);margin-top:20px}
+.dots{display:flex;gap:6px;margin-bottom:28px}
+.dots i{width:8px;height:8px;background:#73809b;border-radius:50%}
+.bar{height:9px;background:#293650;border-radius:10px;margin:13px 0}
+.bar.short{width:55%}.bar.mid{width:75%}
+.highlight{padding:18px;background:#54e8ff10;border:1px solid #54e8ff35;border-radius:12px;color:var(--cyan);font-size:13px;line-height:1.7;margin-top:25px}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.week{padding:23px;border:1px solid var(--line);background:#ffffff05;border-radius:16px}
+.week small{color:var(--cyan);font-weight:800}
+.week h3{font:700 19px 'Space Grotesk';margin:14px 0}
+.week b{display:block;font-size:12px;margin-top:17px}
+.projects{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.project{aspect-ratio:1.1;padding:16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#192541,#0d1426);display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.project:hover{border-color:var(--cyan);transform:translateY(-4px)}
+.project span{font-size:24px}
+.project strong{font-size:12px}
+.project small{font-size:10px;color:var(--muted)}
+.note{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}
+.schedule{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.schedule-card{border:1px solid var(--line);background:#ffffff05;padding:25px;border-radius:17px}
+.schedule-card h3{font:700 20px 'Space Grotesk'}
+.schedule-card p{font-size:14px;color:var(--muted);line-height:1.8}
+.time{font:700 30px 'Space Grotesk';color:var(--cyan);margin:15px 0}
+.trainer{display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;align-items:center;padding:28px;border:1px solid var(--line);background:linear-gradient(120deg,#17213a,#0d1426);border-radius:22px}
+.photo{min-height:250px;border-radius:15px;background:#26395a;display:grid;place-items:center;text-align:center;padding:20px;color:var(--muted);font-size:13px}
+.trainer h3{font:700 27px 'Space Grotesk';margin:12px 0}
+.trainer p{color:var(--muted);font-size:14px;line-height:1.8}
+.price-section{background:radial-gradient(ellipse at center,#4d44a01c,transparent 65%)}
+.price-card{max-width:550px;margin:auto;text-align:center;padding:35px;border:1px solid #54e8ff60;border-radius:23px;background:linear-gradient(145deg,#17213a,#0d1426)}
+.price{font:700 60px 'Space Grotesk';margin:17px 0}
+.price small{font-size:14px;color:var(--muted);font-weight:400}
+.price-card p{font-size:13px;color:var(--muted);line-height:1.8}
+.price-card ul{text-align:left;list-style:none;display:grid;gap:13px;margin:25px 0}
+.price-card li{font-size:14px}
+.price-card li:before{content:"✓";color:var(--cyan);margin-right:10px}
+.price-card button{width:100%}
+.faq{max-width:760px;margin:auto;display:grid;gap:10px}
+details{padding:18px;border:1px solid var(--line);border-radius:13px;background:#ffffff04}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);font-size:13px;line-height:1.8;margin-top:13px}
+footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted);font-size:12px}
+footer p{line-height:1.8;margin-top:15px;max-width:750px}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}
+.reveal.show{opacity:1;transform:translateY(0)}
+.mobile-cta{display:none}
+@media(max-width:850px){
+ .hero-grid,.two-col,.trainer{grid-template-columns:1fr}
+ .modules,.roadmap{grid-template-columns:repeat(2,1fr)}
+ .projects{grid-template-columns:repeat(3,1fr)}
+ .links{display:none}
+ .stat-grid{grid-template-columns:repeat(2,1fr);row-gap:25px}
 }
-.hero{
-padding:100px 0 75px;
-background:
-radial-gradient(ellipse at 80% 10%,#153b68 0%,transparent 45%),
-radial-gradient(ellipse at 15% 70%,#10284b 0%,transparent 40%)
-}
-.hero-grid{
-display:grid;grid-template-columns:1.15fr .85fr;
-align-items:center;gap:45px
-}
-.tag{
-display:inline-block;padding:7px 13px;
-border:1px solid #36dfff65;
-border-radius:30px;color:var(--cyan);
-font-size:10px;font-weight:800;letter-spacing:1px
-}
-h1{
-font-size:clamp(39px,5.8vw,68px);
-line-height:1.12;letter-spacing:-2.5px;
-margin:23px 0;font-weight:900
-}
-.gradient{
-background:linear-gradient(100deg,#36dfff,#75a6ff);
--webkit-background-clip:text;color:transparent
-}
-.hero p{color:var(--muted);font-size:15px;max-width:580px}
-.hero-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:28px}
-.price{font-size:34px;color:var(--cyan);font-weight:900}
-.price small{font-size:12px;color:var(--muted);font-weight:500}
-.hero-note{font-size:11px!important;margin-top:18px}
-.hero-visual{
-min-height:390px;position:relative;
-border:1px solid #315078;border-radius:22px;
-background:linear-gradient(145deg,#142e4b,#091526);
-display:flex;align-items:center;justify-content:center;
-overflow:hidden;padding:25px
-}
-.orb{
-width:190px;height:190px;border-radius:50%;
-background:radial-gradient(circle at 35% 30%,#a7f4ff,#368aff 45%,#07111f 75%);
-box-shadow:0 0 80px #238bff65;
-}
-.float{
-position:absolute;background:#152941;
-border:1px solid #36516f;
-padding:12px 15px;border-radius:10px;
-font-size:12px;font-weight:700
-}
-.f1{top:35px;left:18px}
-.f2{bottom:35px;right:15px}
-.f3{top:50%;right:8px}
-.section{padding:85px 0}
-.center{text-align:center}
-.heading{max-width:720px;margin:0 auto 42px;text-align:center}
-.heading h2{font-size:clamp(28px,4vw,42px);line-height:1.2;font-weight:900}
-.heading p{color:var(--muted);font-size:14px;margin-top:13px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{
-padding:27px;background:linear-gradient(145deg,#12243a,#0c1828);
-border:1px solid var(--border);border-radius:15px;
-transition:.25s
-}
-.card:hover{transform:translateY(-5px);border-color:var(--cyan)}
-.num{font-size:35px;font-weight:900;color:var(--cyan)}
-.week{font-size:10px;color:var(--cyan);font-weight:800;letter-spacing:1px}
-.card h3{font-size:21px;margin:9px 0}
-.card p{color:var(--muted);font-size:13px}
-.card ul{padding-left:19px;margin-top:14px}
-.card li{font-size:12px;color:#c3d1e2;margin:6px 0}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.feature{
-background:#101e31;border:1px solid var(--border);
-padding:22px;border-radius:13px
-}
-.feature .icon{font-size:26px}
-.feature h3{font-size:14px;margin:10px 0}
-.feature p{font-size:12px;color:var(--muted)}
-.instructor{
-display:grid;grid-template-columns:.8fr 1.2fr;
-gap:35px;align-items:center;
-background:linear-gradient(120deg,#142c49,#0d1929);
-border:1px solid #284766;border-radius:20px;padding:30px
-}
-.photo{
-min-height:300px;border-radius:14px;
-background:linear-gradient(145deg,#19395c,#101c30);
-display:flex;align-items:center;justify-content:center;
-text-align:center;color:var(--muted);
-padding:20px;font-size:13px
-}
-.instructor h2{font-size:30px;line-height:1.2;margin:14px 0}
-.instructor p{color:var(--muted);font-size:13px}
-.roadmap{max-width:780px;margin:auto}
-.road{
-display:flex;gap:20px;padding:22px 0;
-border-bottom:1px solid var(--border)
-}
-.road b{color:var(--cyan);font-size:25px}
-.road p{font-size:12px;color:var(--muted)}
-.project-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.project{
-padding:19px 8px;text-align:center;
-border:1px solid var(--border);border-radius:10px;
-background:#101e31
-}
-.project strong{display:block;color:var(--cyan);font-size:22px}
-.project span{font-size:10px;color:var(--muted)}
-.live{
-padding:42px 25px;text-align:center;
-background:linear-gradient(120deg,#13395b,#101c30);
-border:1px solid #36dfff65;border-radius:18px
-}
-.live h2{font-size:32px}
-.live-time{font-size:36px;font-weight:900;color:var(--cyan);margin:15px}
-.enroll{
-max-width:700px;margin:auto;padding:40px 25px;
-text-align:center;border:1px solid #36dfff75;
-border-radius:18px;background:linear-gradient(145deg,#142e4b,#0d1829)
-}
-.enroll .price{font-size:48px;margin:15px}
-.faq{max-width:780px;margin:auto}
-details{
-background:#101e31;border:1px solid var(--border);
-border-radius:10px;padding:17px;margin:10px 0
-}
-summary{font-size:13px;font-weight:700;cursor:pointer}
-details p{font-size:12px;color:var(--muted);margin-top:12px}
-footer{
-border-top:1px solid var(--border);
-padding:35px 0;text-align:center;color:var(--muted);font-size:11px
-}
-.sticky{display:none}
-@media(max-width:750px){
-.hero-grid,.instructor{grid-template-columns:1fr}
-.hero{padding:65px 0}
-.hero-visual{min-height:260px}
-.navlinks{display:none}
-.grid{grid-template-columns:1fr}
-.features{grid-template-columns:1fr 1fr}
-.project-grid{grid-template-columns:repeat(2,1fr)}
-.section{padding:60px 0}
-.sticky{
-display:block;position:fixed;bottom:0;left:0;
-width:100%;padding:10px 15px;
-background:#07111ff5;border-top:1px solid var(--border);
-z-index:99
-}
-.sticky .btn{display:block;text-align:center}
+@media(max-width:520px){
+ section{padding:65px 0}
+ .hero{padding-top:65px}
+ h1{letter-spacing:-2px}
+ .hero p{font-size:15px}
+ .orbit{width:255px;height:255px}
+ .core{width:100px;height:100px;font-size:36px}
+ .modules,.roadmap,.schedule{grid-template-columns:1fr}
+ .projects{grid-template-columns:repeat(2,1fr)}
+ .price-card{padding:25px 19px}
+ .mobile-cta{display:block;position:fixed;bottom:0;left:0;width:100%;padding:12px 5%;background:#080b16ed;border-top:1px solid var(--line);z-index:30}
+ .mobile-cta a{display:block;text-align:center}
+ footer{padding-bottom:90px}
 }
 </style>
 </head>
-
 <body>
 
-<header>
-<div class="container">
 <nav>
-<div class="logo">ZERO <span>TO</span> BUSINESS</div>
-<div class="navlinks">
-<a href="#program">Program</a>
-<a href="#teacher">Trainer</a>
-<a href="#classes">Live Classes</a>
+<div class="container nav">
+<a class="logo" href="#">ZERO<span>.</span> BUSINESS</a>
+<div class="links">
+<a href="#program">Program</a><a href="#roadmap">Roadmap</a><a href="#projects">Projects</a><a href="#trainer">Trainer</a><a href="#faq">FAQ</a>
 </div>
-<a class="navbtn" href="#enroll">JOIN ₹499</a>
+<a class="btn" href="#enroll">Explore Program ↗</a>
+</div>
 </nav>
+
+<header class="hero">
+<div class="container hero-grid">
+<div>
+<div class="tag">30-DAY LIVE AI BUSINESS PROGRAM</div>
+<h1>Don't Just Learn AI.<br><span class="gradient">Build With It.</span></h1>
+<p>Learn to create websites, apps, YouTube content and AI-powered business systems through practical, live training.</p>
+<div class="actions">
+<a class="btn" href="#program">Explore The Program ↗</a>
+<a class="secondary" href="#roadmap">View 30-Day Roadmap</a>
+</div>
+<p style="font-size:12px">30 days of structured learning · Live Zoom classes · Practical demonstrations</p>
+</div>
+<div class="visual">
+<div class="orbit"><div class="core">AI</div></div>
+<div class="float f1"><strong>4 AI Skill Paths</strong><small>One structured program</small></div>
+<div class="float f2"><strong>30 Days</strong><small>Learn by building</small></div>
+</div>
 </div>
 </header>
 
-<section class="hero">
-<div class="container hero-grid">
-<div>
-<div class="tag">30-DAY LIVE PRACTICAL PROGRAM</div>
-<h1>Learn 4 Ways to<br><span class="gradient">Earn With AI</span></h1>
-<p>
-AI से Websites बनाना, Apps तैयार करना,
-YouTube Business चलाना और अपनी AI Company
-शुरू करना सीखें। एक structured training program में
-चार Digital Business Models का practical experience लें।
-</p>
-<div class="hero-actions">
-<a href="#enroll" class="btn">EXPLORE THE PROGRAM →</a>
-<div class="price">₹499 <small>/ Course Fee</small></div>
-</div>
-<p class="hero-note">Daily Zoom Class · 8 PM IST · Hinglish · Mobile + Laptop</p>
-</div>
+<div class="stats"><div class="container stat-grid">
+<div class="stat"><strong>30</strong><span>Days of learning</span></div>
+<div class="stat"><strong>04</strong><span>Learning paths</span></div>
+<div class="stat"><strong>8 PM</strong><span>Daily live class</span></div>
+<div class="stat"><strong>20</strong><span>Website demo projects</span></div>
+</div></div>
 
-<div class="hero-visual">
-<div class="orb"></div>
-<div class="float f1">✦ AI Website Creation</div>
-<div class="float f2">✦ Live Practical Learning</div>
-<div class="float f3">✦ 4 Business Models</div>
-</div>
-</div>
-</section>
+<section id="program"><div class="container">
+<div class="heading reveal"><span class="kicker">THE LEARNING SYSTEM</span><h2>Four skills. <span class="gradient">One direction.</span></h2><p>A step-by-step introduction to practical AI tools, creation workflows and digital services.</p></div>
+<div class="modules">
+<article class="module reveal"><div class="num">01 / WEEK ONE</div><div class="module-icon">◈</div><h3>AI Website Business</h3><p>Website planning, AI-assisted design, building and presenting website projects.</p><span class="days">DAYS 01–07</span></article>
+<article class="module reveal"><div class="num">02 / WEEK TWO</div><div class="module-icon">▣</div><h3>AI App Creation</h3><p>Explore app ideas, AI-assisted development, testing and project demonstrations.</p><span class="days">DAYS 08–14</span></article>
+<article class="module reveal"><div class="num">03 / WEEK THREE</div><div class="module-icon">▷</div><h3>AI YouTube System</h3><p>Topic research, script writing, content planning and AI video workflows.</p><span class="days">DAYS 15–21</span></article>
+<article class="module reveal"><div class="num">04 / WEEK FOUR</div><div class="module-icon">⌘</div><h3>AI Agency & Automation</h3><p>AI services, agents, automation concepts and digital business planning.</p><span class="days">DAYS 22–30</span></article>
+</div></div></section>
 
-<section class="section">
-<div class="container">
-<div class="heading">
-<h2>Not Just Learning.<br><span class="gradient">Build Real Skills.</span></h2>
-<p>Learn by watching demonstrations, practicing and completing projects.</p>
+<section class="dark-section"><div class="container two-col">
+<div class="reveal"><span class="kicker">BEYOND THEORY</span><h2>Learn it.<br><span class="gradient">Build it. Understand it.</span></h2><p>This program focuses on guided demonstrations and practical exercises. Explore how digital projects are planned, created and presented.</p>
+<div class="features"><div class="feature"><b>✓</b> Live step-by-step demonstrations</div><div class="feature"><b>✓</b> Practical assignments</div><div class="feature"><b>✓</b> WhatsApp learning community</div><div class="feature"><b>✓</b> Four structured learning paths</div></div>
 </div>
-<div class="features">
-<div class="feature"><div class="icon">💻</div><h3>Live Demonstrations</h3><p>AI tools पर वास्तविक काम करके सीखें।</p></div>
-<div class="feature"><div class="icon">🛠️</div><h3>Practical Assignments</h3><p>हर Module में अभ्यास और Projects।</p></div>
-<div class="feature"><div class="icon">🎯</div><h3>Business Skills</h3><p>Portfolio, Pricing और Client Communication।</p></div>
-<div class="feature"><div class="icon">📱</div><h3>Mobile + Laptop</h3><p>दोनों Devices पर उपयोगी Skills।</p></div>
-<div class="feature"><div class="icon">👨‍🏫</div><h3>Live Doubt Solving</h3><p>Zoom Class में अपने सवाल पूछें।</p></div>
-<div class="feature"><div class="icon">🚀</div><h3>Business Roadmap</h3><p>अपना Digital Business Plan बनाएँ।</p></div>
-</div>
-</div>
-</section>
+<div class="preview reveal"><strong>LEARNING PREVIEW</strong><div class="preview-window"><div class="dots"><i></i><i></i><i></i></div><h3>Your next idea starts here.</h3><div class="bar mid"></div><div class="bar"></div><div class="bar short"></div><div class="highlight">BUILD / TEST / IMPROVE<br>Understand the process behind creating useful digital projects with AI tools.</div></div></div>
+</div></section>
 
-<section class="section" id="program">
-<div class="container">
-<div class="heading">
-<h2>Your 30-Day <span class="gradient">AI Business Roadmap</span></h2>
-<p>चार सप्ताह, चार अलग-अलग Digital Business Models।</p>
-</div>
-<div class="grid">
-<div class="card">
-<div class="week">WEEK 01 · DAY 1–7</div>
-<div class="num">01</div>
-<h3>AI Website Business</h3>
-<p>Professional Websites बनाना और Client Services देना सीखें।</p>
-<ul>
-<li>AI Website Creation</li>
-<li>Business & Corporate Design</li>
-<li>Responsive Website</li>
-<li>GitHub Publishing</li>
-<li>Client Finding & Pricing</li>
-<li>Website Selling Practice</li>
-</ul>
-</div>
-<div class="card">
-<div class="week">WEEK 02 · DAY 8–14</div>
-<div class="num">02</div>
-<h3>AI App Development</h3>
-<p>AI Tools से Apps बनाना और App Services देना सीखें।</p>
-<ul>
-<li>AI App Creation</li>
-<li>App UI Design</li>
-<li>Testing Basics</li>
-<li>Publishing Basics</li>
-<li>Client App Projects</li>
-</ul>
-</div>
-<div class="card">
-<div class="week">WEEK 03 · DAY 15–21</div>
-<div class="num">03</div>
-<h3>AI YouTube Business</h3>
-<p>AI से Content Creation और Channel Management सीखें।</p>
-<ul>
-<li>Channel Setup</li>
-<li>AI Script & Voice</li>
-<li>Video Creation</li>
-<li>Shorts & Long Videos</li>
-<li>Monetization Rules</li>
-</ul>
-</div>
-<div class="card">
-<div class="week">WEEK 04 · DAY 22–30</div>
-<div class="num">04</div>
-<h3>Build Your AI Company</h3>
-<p>AI Services और Automation के साथ Business Plan बनाएँ।</p>
-<ul>
-<li>AI Agency Basics</li>
-<li>AI Agents</li>
-<li>Business Automation</li>
-<li>Service Development</li>
-<li>Client Management</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section" id="teacher">
-<div class="container">
-<div class="instructor">
-<div class="photo">
-<div>
-<h2>YOUR PHOTO</h2>
-<p>यहाँ अपनी Professional Trainer Photo लगाएँ।</p>
-</div>
-</div>
-<div>
-<div class="tag">MEET YOUR TRAINER</div>
-<h2>Learn Directly With Your Trainer</h2>
-<p>
-इस Program में आपको Live Zoom Sessions के माध्यम से
-चारों AI Business Models की Practical Training दी जाएगी।
-Trainer के साथ सीखें, सवाल पूछें और अपने Projects पर काम करें।
-</p>
-<br>
-<p><strong style="color:#36dfff">Trainer Name:</strong> [अपना नाम यहाँ लिखें]</p>
-<p><strong style="color:#36dfff">Training Language:</strong> Hindi + English</p>
-<p><strong style="color:#36dfff">Class:</strong> Daily Live Zoom</p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section">
-<div class="container">
-<div class="heading">
-<h2>20 Website <span class="gradient">Demo Projects</span></h2>
-<p>तैयार Projects के जरिए Website Development का अनुभव लें।</p>
-</div>
-<div class="project-grid">
-<div class="project"><strong>01</strong><span>Website Demo</span></div>
-<div class="project"><strong>02</strong><span>Website Demo</span></div>
-<div class="project"><strong>03</strong><span>Website Demo</span></div>
-<div class="project"><strong>04</strong><span>Website Demo</span></div>
-<div class="project"><strong>05</strong><span>Website Demo</span></div>
-<div class="project"><strong>06</strong><span>Website Demo</span></div>
-<div class="project"><strong>07</strong><span>Website Demo</span></div>
-<div class="project"><strong>08</strong><span>Website Demo</span></div>
-<div class="project"><strong>09</strong><span>Website Demo</span></div>
-<div class="project"><strong>10</strong><span>Website Demo</span></div>
-<div class="project"><strong>11</strong><span>Website Demo</span></div>
-<div class="project"><strong>12</strong><span>Website Demo</span></div>
-<div class="project"><strong>13</strong><span>Website Demo</span></div>
-<div class="project"><strong>14</strong><span>Website Demo</span></div>
-<div class="project"><strong>15</strong><span>Website Demo</span></div>
-<div class="project"><strong>16</strong><span>Website Demo</span></div>
-<div class="project"><strong>17</strong><span>Website Demo</span></div>
-<div class="project"><strong>18</strong><span>Website Demo</span></div>
-<div class="project"><strong>19</strong><span>Website Demo</span></div>
-<div class="project"><strong>20</strong><span>Website Demo</span></div>
-</div>
-</div>
-</section>
-
-<section class="section" id="classes">
-<div class="container">
-<div class="live">
-<div class="tag">LIVE TRAINING PROGRAM</div>
-<h2>Learn Together. Build Together.</h2>
-<div class="live-time">08:00 PM IST</div>
-<p>Daily Zoom Class · Minimum 2 Hours</p>
-<p>Hinglish · Live Demonstrations · Practical Work · Doubt Solving</p>
-</div>
-</div>
-</section>
-
-<section class="section">
-<div class="container">
-<div class="heading">
-<h2>How Your Learning Journey Works</h2>
-</div>
+<section id="roadmap"><div class="container">
+<div class="heading reveal"><span class="kicker">YOUR 30-DAY JOURNEY</span><h2>A clear path from <span class="gradient">idea to execution.</span></h2><p>Each stage introduces a new skill and time to explore it through guided practice.</p></div>
 <div class="roadmap">
-<div class="road"><b>01</b><div><strong>Days 1–7: Websites</strong><p>AI Website Creation and Client Service Skills.</p></div></div>
-<div class="road"><b>02</b><div><strong>Days 8–14: Apps</strong><p>AI App Development and App Service Skills.</p></div></div>
-<div class="road"><b>03</b><div><strong>Days 15–21: YouTube</strong><p>AI Content Creation and Channel Management.</p></div></div>
-<div class="road"><b>04</b><div><strong>Days 22–30: AI Company</strong><p>AI Services, Automation and Business Planning.</p></div></div>
-</div>
-</div>
-</section>
+<article class="week reveal"><small>WEEK 01 · DAYS 1–7</small><h3>Website Creation</h3><p>Website structure, design basics, AI tools, responsive pages and project presentation.</p><b>Website project practice</b></article>
+<article class="week reveal"><small>WEEK 02 · DAYS 8–14</small><h3>App Creation</h3><p>App planning, AI-assisted building, basic testing and presenting an app concept.</p><b>App prototype practice</b></article>
+<article class="week reveal"><small>WEEK 03 · DAYS 15–21</small><h3>YouTube Workflow</h3><p>Research, scripts, content calendars, visuals and AI-assisted production.</p><b>Content workflow practice</b></article>
+<article class="week reveal"><small>WEEK 04 · DAYS 22–30</small><h3>AI Business Systems</h3><p>Service ideas, automation concepts, AI agents and digital business planning.</p><b>Business plan practice</b></article>
+</div></div></section>
 
-<section class="section" id="enroll">
-<div class="container">
-<div class="enroll">
-<div class="tag">FOUNDING BATCH</div>
-<h2>Take Your First Step Into AI Business</h2>
-<p style="color:#9aabc1;font-size:13px;margin-top:12px">
-30 Days · 4 Business Models · Live Practical Training
-</p>
-<div class="price">₹499</div>
-<p style="font-size:12px;color:#9aabc1;margin-bottom:22px">
-Course Fee · One-time payment
-</p>
-<a class="btn" href="YOUR_PAYMENT_LINK">ENROLL NOW — ₹499 →</a>
-<p style="font-size:11px;color:#9aabc1;margin-top:17px">
-Admission and WhatsApp Community details will be shared after payment verification.
-</p>
-</div>
-</div>
-</section>
+<section id="projects" class="dark-section"><div class="container">
+<div class="heading reveal"><span class="kicker">PROJECT SHOWCASE</span><h2>Explore the <span class="gradient">20-project collection.</span></h2><p>A showcase area for website projects created for demonstrations and learning.</p></div>
+<div class="projects" id="projectGrid"></div>
+<p class="note">Replace these demo slots with your actual project screenshots and live links.</p>
+</div></section>
 
-<section class="section">
-<div class="container">
-<div class="heading"><h2>Frequently Asked Questions</h2></div>
+<section><div class="container">
+<div class="heading reveal"><span class="kicker">LIVE LEARNING</span><h2>Learn together. <span class="gradient">Build consistently.</span></h2></div>
+<div class="schedule">
+<div class="schedule-card reveal"><h3>Daily Live Zoom Class</h3><div class="time">08:00 PM</div><p>Daily live learning session planned for at least two hours. Meeting details will be shared with enrolled participants.</p></div>
+<div class="schedule-card reveal"><h3>WhatsApp Community</h3><div class="time">Learn + Discuss</div><p>Community for announcements, class updates, questions and sharing practice work.</p></div>
+</div></div></section>
+
+<section id="trainer"><div class="container">
+<div class="heading reveal"><span class="kicker">MEET YOUR INSTRUCTOR</span><h2>Learn with a <span class="gradient">real person.</span></h2></div>
+<div class="trainer reveal">
+<div class="photo">ADD YOUR REAL PHOTO HERE</div>
+<div><span class="kicker">PROGRAM INSTRUCTOR</span><h3>[Your Real Name]</h3><p>Introduce yourself here. Explain your real experience with websites, AI tools and the projects you have built. Tell learners what they can expect from your classes.</p></div>
+</div></div></section>
+
+<section class="price-section" id="enroll"><div class="container">
+<div class="heading reveal"><span class="kicker">PROGRAM ENROLLMENT</span><h2>Start your <span class="gradient">learning journey.</span></h2><p>One structured 30-day program covering four practical AI learning paths.</p></div>
+<div class="price-card reveal">
+<div class="kicker">30-DAY PROGRAM</div><div class="price">₹499 <small>/ one-time fee</small></div>
+<p>Review the course details, schedule and policies before enrolling.</p>
+<ul><li>Four AI learning modules</li><li>Daily live Zoom class at 8 PM</li><li>Practical demonstrations</li><li>WhatsApp learning community</li><li>30-day structured roadmap</li></ul>
+<button class="btn" id="enrollBtn">Enrollment link coming soon</button>
+<p style="margin-top:14px;font-size:11px">Payment will be enabled after official payment and contact details are configured.</p>
+</div></div></section>
+
+<section id="faq"><div class="container">
+<div class="heading reveal"><span class="kicker">QUESTIONS & ANSWERS</span><h2>Before you <span class="gradient">get started.</span></h2></div>
 <div class="faq">
-<details><summary>क्या Beginners यह Course कर सकते हैं?</summary><p>हाँ। यह Program शुरुआती विद्यार्थियों के लिए है। Basic Mobile या Laptop Knowledge उपयोगी होगी।</p></details>
-<details><summary>क्या रोज Live Class होगी?</summary><p>हाँ। रोज रात 8 बजे कम से कम 2 घंटे की Zoom Class निर्धारित है।</p></details>
-<details><summary>क्या Mobile से सीख सकते हैं?</summary><p>हाँ। कई काम Mobile से हो सकते हैं। कुछ Advanced Development Tasks के लिए Laptop बेहतर रहेगा।</p></details>
-<details><summary>क्या 30 दिनों में कमाई की Guarantee है?</summary><p>नहीं। यह Skill Training है। कमाई Skills, Practice, Clients और Market Opportunities पर निर्भर करेगी।</p></details>
-<details><summary>Payment के बाद क्या मिलेगा?</summary><p>Payment Verification के बाद Admission Confirmation और WhatsApp Community Joining Instructions दिए जाएँगे।</p></details>
-</div>
-</div>
-</section>
+<details><summary>What will I learn in 30 days?</summary><p>The program introduces website creation, app creation, AI YouTube workflows and AI business/automation concepts through guided lessons and practice.</p></details>
+<details><summary>Are classes live?</summary><p>Daily live Zoom classes are planned for 8 PM, with a minimum planned duration of two hours. Schedule updates will be shared with enrolled learners.</p></details>
+<details><summary>Do I need coding experience?</summary><p>Beginners can join. The course explains tools and concepts step by step, but learners need to practise regularly.</p></details>
+<details><summary>Will I definitely earn money?</summary><p>No. Income is not guaranteed. Results depend on your skills, practice, effort, market demand and ability to find clients or build an audience.</p></details>
+<details><summary>How do I join?</summary><p>Verified enrollment and payment details will be published here once the official process is ready.</p></details>
+</div></div></section>
 
-<footer>
-<div class="container">
-<strong>ZERO TO WEBSITE BUSINESS</strong>
-<p>Learn AI. Build Skills. Create Opportunities.</p>
-<p>© 2026 All Rights Reserved.</p>
-<p>Course outcomes vary. No guaranteed income or employment.</p>
-</div>
-</footer>
+<footer><div class="container">
+<div class="logo">ZERO<span>.</span> BUSINESS</div>
+<p>© 2026 Zero to Website Business<br>Educational program. Participation does not guarantee employment, clients or income. Confirm instructor identity, schedule, support details and refund policy before payment.</p>
+</div></footer>
 
-<div class="sticky">
-<a href="#enroll" class="btn">JOIN COURSE — ₹499</a>
-</div>
+<div class="mobile-cta"><a href="#enroll" class="btn">Explore Enrollment — ₹499</a></div>
 
+<script>
+const projects=[
+"Business Website","Restaurant Website","Portfolio Website","Agency Website",
+"Corporate Website","Education Website","Travel Website","Real Estate Website",
+"Fitness Website","Technology Website","Fashion Website","Grocery Website",
+"Photography Website","Interior Website","Consulting Website","Event Website",
+"Medical Website","Automobile Website","Product Website","Landing Page"
+];
+const icons=["◈","▣","⌘","✦","◇"];
+const grid=document.getElementById("projectGrid");
+projects.forEach((name,i)=>{
+ const card=document.createElement("div");
+ card.className="project reveal";
+ const span=document.createElement("span");
+ span.textContent=icons[i%icons.length];
+ const strong=document.createElement("strong");
+ strong.textContent=String(i+1).padStart(2,"0")+" / "+name;
+ const small=document.createElement("small");
+ small.textContent="PROJECT DEMO SLOT";
+ card.append(span,strong,small);
+ grid.appendChild(card);
+});
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("show");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+document.getElementById("enrollBtn").addEventListener("click",()=>{
+ alert("Official enrollment and payment details will be added here soon.");
+});
+</script>
 </body>
 </html>
